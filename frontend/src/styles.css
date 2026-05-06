@@ -1,0 +1,28 @@
+/* =========================
+   GLOBAL (FIXED IMS THEME)
+========================= */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0f172a;   /* dark SaaS base */
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Smooth text rendering */
+* {
+  box-sizing: border-box;
+}
+
+/* Links */
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

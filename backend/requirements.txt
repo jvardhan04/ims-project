@@ -1,0 +1,43 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+
+# Database Layer
+asyncpg
+motor
+redis
+
+# Validation / Schema
+pydantic
+
+# Config Management
+python-dotenv
+
+# Retry / Resilience
+tenacity
+
+# HTTP Client (internal calls / future microservices)
+httpx
+
+# Performance / Serialization
+orjson
+
+# -------------------------
+# 🔥 ADDED FOR IMS (IMPORTANT)
+# -------------------------
+
+# Logging (structured logs for incidents)
+loguru
+
+# CORS support (frontend integration)
+fastapi[all]
+
+# Testing framework (VERY IMPORTANT for evaluation)
+pytest
+pytest-asyncio
+
+# Time handling (MTTR, windows, debounce accuracy)
+python-dateutil
+
+# Optional but good for production observability
+prometheus-client
